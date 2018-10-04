@@ -1,5 +1,5 @@
 Welcome to the NRSimulations-git wiki!
 
 Current Parameter Distribution in CoRe Database: 
-![COREParameterDistribution](uploads/22b358b9a6ce327e7476aea0402f163d/COREParameterDistribution.png)
+![](https://github.com/Huxford/NRSimulations-git/blob/master/figures/COREParameterDistribution.png)
 
