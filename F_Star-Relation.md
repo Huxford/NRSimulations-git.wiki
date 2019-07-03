@@ -16,3 +16,6 @@ Note: the axes missing from the surface plot are Lambda1 and Lambda2 in x and y 
 Additionally, the same parameter sets used to generate the NR waveforms were used to generate SEOBNRv4T and TEOBResumROM waveforms. Fstar was then calculated from these and plotted with the NR results as shown below. Please note the the NR data shown below includes duplicity in extraction radius and resolution of the files. 
 
 ![](https://github.com/Huxford/NRSimulations-git/blob/master/Plots/Final_ResultPlots/ReadEOBNR_Fpeak.png)
+
+
+Recently, this was done as well with a slightly different x-axis which takes into account the mass ratio. 
